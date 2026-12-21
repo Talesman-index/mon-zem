@@ -53,3 +53,11 @@ Les fonctions de lecture et d’écriture utilisent localStorage. Les référenc
 - [SLICE, documentaire sur le Bénin](https://www.youtube.com/watch?v=HYyUhD8ZAVI) complète le contexte du métier. Seuls le descriptif et des images d’aperçu ont été consultés. Le phare et les rétroviseurs de la moto illustrent le profil des petites routières.
 
 Les photos fournies inspirent la vue arrière de trois quarts, le casque sombre, les manches blanches, le jean, la selle longue et la plaque sous le feu. Le premier visuel identifie une Bajaj Boxer MS 100S. Les marquages varient et les pièces jointes ne permettent pas de confirmer la mention NPC ni le format actuel. Le placement de NPC au-dessus du numéro fictif 01234567 suit le brief. Les illustrations originales du conducteur et du décor ont été générées séparément, puis composées et animées en SVG et CSS.
+
+## Partage et installation
+
+Le lien public [Mon Zem](https://mon-zem.vercel.app/) utilise une carte Open Graph et Twitter de 1 200 × 630 pixels. En cas de changement de domaine, modifier la constante `site` dans la configuration Nuxt.
+
+En production, ouvrir l’application en ligne une première fois pour mettre ses ressources en cache. Le menu affiche « Installer Mon Zem » quand le navigateur propose l’installation. Sur iPhone, utiliser le menu de partage de Safari puis « Sur l’écran d’accueil ». Les vérifications fictives et les signalements locaux restent disponibles hors connexion. La suppression des données du site efface aussi les signalements.
+
+Pour tester la PWA en local, utiliser la version de production sur localhost. Le service worker est désactivé pendant le développement.

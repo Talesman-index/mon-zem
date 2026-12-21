@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ArrowRight, ArrowLeft, ScanLine, ShieldCheck, FilePenLine, Search, TriangleAlert, Copy, Check, Menu, X, Users, BookOpen, CircleCheck, ChevronDown } from 'lucide-vue-next'
+import { ArrowRight, ArrowLeft, Download, ScanLine, ShieldCheck, FilePenLine, Search, TriangleAlert, Copy, Check, Menu, X, Users, BookOpen, CircleCheck, ChevronDown } from 'lucide-vue-next'
 import { demoNumber, lookup, saveIncident, listReports, type Report } from './services/demo'
 
 const slides = [
@@ -76,6 +76,7 @@ onUnmounted(()=>window.removeEventListener('storage',sync))
         <button aria-label="Menu" :aria-expanded="menu" class="menu" @click.stop="menu=!menu"><component :is="menu?X:Menu" /></button>
       </div>
       <nav v-if="menu">
+        <button v-if="$pwa?.showInstallPrompt" @click="$pwa.install()"><Download/>Installer Mon Zem</button>
         <button @click="go('search')"><Search/>Vérifier un numéro</button>
         <button @click="go('report')"><TriangleAlert/>Signaler un incident</button>
         <button @click="go('agent')"><Users/>Vue agent</button>
